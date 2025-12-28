@@ -1,0 +1,98 @@
+[
+  {
+    "Title": "Reply to vendor invoice clarification email",
+    "Source": {
+      "Source Type": "email",
+      "Source Name": "Gmail",
+      "Source Item": "Hi Ed,\n\nJust following up on invoice INV-4821. Can you please confirm whether line item 3 relates to the December support hours or January? Once confirmed I can finalise processing.\n\nThanks,\nAccounts Payable"
+    },
+    "Deadline": "2025-12-28T12:00:00+11:00",
+    "Priority": "Low",
+    "Description": "Confirm invoice line item detail and reply to accounts team.",
+    "EstimatedMinutes": 10
+  },
+  {
+    "Title": "Book car service appointment",
+    "Source": {
+      "Source Type": "note",
+      "Source Name": "Obsidian",
+      "Source Item": "Car is due for its 30,000 km service. Need to call dealership or book online sometime next week."
+    },
+    "Deadline": "2026-01-10T17:00:00+11:00",
+    "Priority": "Low",
+    "Description": "Find a suitable time and book a routine car service.",
+    "EstimatedMinutes": 30
+  },
+  {
+    "Title": "Triage production alert from monitoring",
+    "Source": {
+      "Source Type": "Slack",
+      "Source Name": "#prod-alerts",
+      "Source Item": "\ud83d\udea8 Alert: Elevated error rate detected on /api/schedule endpoint. Error rate > 5% for last 10 minutes. Impact currently unknown."
+    },
+    "Deadline": "2025-12-27T20:30:00+11:00",
+    "Priority": "High",
+    "Description": "Investigate production alert, identify root cause, and determine if action is required.",
+    "EstimatedMinutes": 60
+  },
+  {
+    "Title": "Refactor time estimation module for readability",
+    "Source": {
+      "Source Type": "GitHub",
+      "Source Name": "Nornir Repository",
+      "Source Item": "Internal note: The time_estimation module has grown organically and could benefit from clearer function boundaries, docstrings, and reduced duplication."
+    },
+    "Deadline": "2026-01-15T17:00:00+11:00",
+    "Priority": "Medium",
+    "Description": "Clean up and refactor the time estimation code to improve maintainability and clarity.",
+    "EstimatedMinutes": 60
+  },
+  {
+    "Title": "Read and annotate causal inference lecture notes",
+    "Source": {
+      "Source Type": "document",
+      "Source Name": "Harvard Online",
+      "Source Item": "Week 4 lecture notes covering causal diagrams, backdoor criterion, and identification strategies. Recommended to read before next tutorial."
+    },
+    "Deadline": "2026-01-05T09:00:00+11:00",
+    "Priority": "Medium",
+    "Description": "Read lecture notes and make personal annotations for study.",
+    "EstimatedMinutes": 60
+  },
+  {
+    "Title": "Draft outline for personal blog post on local-first LLM tools",
+    "Source": {
+      "Source Type": "note",
+      "Source Name": "Obsidian",
+      "Source Item": "Idea: write about running LLMs locally (Ollama, LM Studio), trade-offs vs cloud, privacy, and performance. This is just an outline, not a full post."
+    },
+    "Deadline": "2026-01-12T17:00:00+11:00",
+    "Priority": "Low",
+    "Description": "Create a rough outline with key points for a blog post.",
+    "EstimatedMinutes": 60
+  },
+  {
+    "Title": "Prepare agenda for architecture review meeting",
+    "Source": {
+      "Source Type": "calendar",
+      "Source Name": "Google Calendar",
+      "Source Item": "Architecture review meeting scheduled for Friday 10\u201311am with platform and data teams. Agenda needs to be circulated in advance."
+    },
+    "Deadline": "2026-01-02T16:00:00+11:00",
+    "Priority": "High",
+    "Description": "Draft and share a clear agenda for the upcoming architecture review meeting.",
+    "EstimatedMinutes": 45
+  },
+  {
+    "Title": "Organise photos from holiday trip",
+    "Source": {
+      "Source Type": "note",
+      "Source Name": "Photos App",
+      "Source Item": "Photos from December trip need sorting into albums and deleting obvious duplicates."
+    },
+    "Deadline": "2026-01-20T17:00:00+11:00",
+    "Priority": "Low",
+    "Description": "Sort, curate, and organise holiday photos.",
+    "EstimatedMinutes": 60
+  }
+]

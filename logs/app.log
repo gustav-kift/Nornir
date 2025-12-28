@@ -1,0 +1,1083 @@
+2025-12-27 20:05:07 INFO __main__: Loaded system prompt and task data
+2025-12-27 20:05:12 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:05:12 INFO __main__: Estimated time: 60
+
+2025-12-27 20:06:24 INFO __main__: Loaded system prompt and task data
+2025-12-27 20:06:25 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:25 INFO __main__: Estimated time: 60
+
+2025-12-27 20:06:25 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:25 INFO __main__: Estimated time: 60
+
+2025-12-27 20:06:25 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:25 INFO __main__: Estimated time: 60
+
+2025-12-27 20:06:26 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:26 INFO __main__: Estimated time: 60
+
+2025-12-27 20:06:26 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:26 INFO __main__: Estimated time: 60
+2025-12-27 20:06:26 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:26 INFO __main__: Estimated time: 60
+2025-12-27 20:06:27 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:27 INFO __main__: Estimated time: 60
+
+2025-12-27 20:06:27 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:27 INFO __main__: Estimated time: 60
+
+2025-12-27 20:06:27 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:27 INFO __main__: Estimated time: 60
+2025-12-27 20:06:27 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:27 INFO __main__: Estimated time: 60
+2025-12-27 20:06:28 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:28 INFO __main__: Estimated time: 60
+2025-12-27 20:06:28 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:28 INFO __main__: Estimated time: 60
+2025-12-27 20:06:28 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:28 INFO __main__: Estimated time: 60
+2025-12-27 20:06:28 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:28 INFO __main__: Estimated time: 60
+
+2025-12-27 20:06:29 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:29 INFO __main__: Estimated time: 60
+2025-12-27 20:06:29 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:29 INFO __main__: Estimated time: 60
+
+2025-12-27 20:06:29 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:29 INFO __main__: Estimated time: 60
+
+2025-12-27 20:06:30 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:30 INFO __main__: Estimated time: 60
+2025-12-27 20:06:30 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:30 INFO __main__: Estimated time: 60
+
+2025-12-27 20:06:30 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:30 INFO __main__: Estimated time: 60
+2025-12-27 20:06:30 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:06:30 INFO __main__: Estimated time: 60
+2025-12-27 20:08:00 INFO __main__: Loaded system prompt and task data
+2025-12-27 20:08:00 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:08:00 INFO __main__: Estimated time: 60
+
+2025-12-27 20:08:01 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:08:01 INFO __main__: Estimated time: 60
+2025-12-27 20:08:01 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:08:01 INFO __main__: Estimated time: 60
+2025-12-27 20:08:01 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:08:01 INFO __main__: Estimated time: 60
+2025-12-27 20:08:01 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:08:01 INFO __main__: Estimated time: 60
+2025-12-27 20:08:02 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:08:02 INFO __main__: Estimated time: 60
+
+2025-12-27 20:08:02 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:08:02 INFO __main__: Estimated time: 60
+2025-12-27 20:08:02 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:08:02 INFO __main__: Estimated time: 60
+
+2025-12-27 20:08:03 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:08:03 INFO __main__: Estimated time: 60
+2025-12-27 20:08:03 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:08:03 INFO __main__: Estimated time: 60
+2025-12-27 20:08:03 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:08:03 INFO __main__: Estimated time: 60
+2025-12-27 20:08:40 INFO __main__: Loaded system prompt and task data
+2025-12-27 20:08:41 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:08:41 INFO __main__: Estimated time: 60
+
+2025-12-27 20:08:42 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:08:42 INFO __main__: Estimated time: 60
+
+2025-12-27 20:08:42 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:08:42 INFO __main__: Estimated time: 60
+
+2025-12-27 20:10:43 INFO __main__: Loaded system prompt and task data
+2025-12-27 20:10:44 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:10:44 INFO __main__: Estimated time: 15
+
+2025-12-27 20:10:45 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:10:45 INFO __main__: Estimated time: 60
+
+2025-12-27 20:10:45 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:10:45 INFO __main__: Estimated time: 60
+
+2025-12-27 20:10:46 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:10:46 INFO __main__: Estimated time: 60
+
+2025-12-27 20:10:46 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:10:46 INFO __main__: Estimated time: 60
+
+2025-12-27 20:10:47 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:10:47 INFO __main__: Estimated time: 60
+
+2025-12-27 20:10:48 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:10:48 INFO __main__: Estimated time: 60
+
+2025-12-27 20:10:48 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:10:48 INFO __main__: Estimated time: 60
+
+2025-12-27 20:12:03 INFO __main__: Loaded system prompt and task data
+2025-12-27 20:12:04 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:12:04 INFO __main__: Estimated time: 10
+
+2025-12-27 20:12:05 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:12:05 INFO __main__: Estimated time: 30
+
+2025-12-27 20:12:05 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:12:05 INFO __main__: Estimated time: 60
+
+2025-12-27 20:12:06 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:12:06 INFO __main__: Estimated time: 90
+
+2025-12-27 20:12:07 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:12:07 INFO __main__: Estimated time: 45
+
+2025-12-27 20:12:07 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:12:07 INFO __main__: Estimated time: 60
+
+2025-12-27 20:12:08 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:12:08 INFO __main__: Estimated time: 60
+
+2025-12-27 20:12:08 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:12:08 INFO __main__: Estimated time: 60
+
+2025-12-27 20:12:44 INFO __main__: Loaded system prompt and task data
+2025-12-27 20:12:54 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:12:54 INFO __main__: Estimated time: 45
+2025-12-27 20:12:55 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:12:55 INFO __main__: Estimated time: 45
+2025-12-27 20:12:56 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:12:56 INFO __main__: Estimated time: 25
+2025-12-27 20:12:56 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:12:56 INFO __main__: Estimated time: 60
+2025-12-27 20:12:57 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:12:57 INFO __main__: Estimated time: 45
+2025-12-27 20:12:58 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:12:58 INFO __main__: Estimated time: 75
+2025-12-27 20:12:59 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:12:59 INFO __main__: Estimated time: 30 minutes.
+2025-12-27 20:13:00 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:13:00 INFO __main__: Estimated time: 45
+2025-12-27 20:14:24 INFO __main__: Loaded system prompt and task data
+2025-12-27 20:14:53 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:14:53 INFO __main__: Estimated time: 10
+2025-12-27 20:15:10 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:15:10 INFO __main__: Estimated time: 10
+2025-12-27 20:40:56 INFO __main__: Loaded system prompt and task data
+2025-12-27 20:47:44 INFO __main__: Loaded system prompt and task data
+2025-12-27 20:47:59 INFO __main__: Loaded system prompt and task data
+2025-12-27 20:48:06 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:48:06 INFO __main__: Estimated time: 10
+2025-12-27 20:48:06 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:48:06 INFO __main__: Estimated time: 30
+2025-12-27 20:48:07 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:48:07 INFO __main__: Estimated time: 60
+2025-12-27 20:48:08 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:48:08 INFO __main__: Estimated time: 60
+2025-12-27 20:48:08 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:48:08 INFO __main__: Estimated time: 60
+2025-12-27 20:48:09 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:48:09 INFO __main__: Estimated time: 60
+2025-12-27 20:48:09 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:48:09 INFO __main__: Estimated time: 45
+2025-12-27 20:48:10 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:48:10 INFO __main__: Estimated time: 60
+2025-12-27 20:51:28 INFO __main__: Loaded system prompt and task data
+2025-12-27 20:51:29 INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-27 20:51:29 INFO __main__: Estimated time: 10
+2025-12-27 20:52:33 INFO __main__: Loaded system prompt and task data
+2025-12-27 20:52:34 INFO __main__: Estimated time: 10
+2025-12-27 20:54:04 INFO __main__: Loaded system prompt and task data
+2025-12-27 20:54:04 INFO __main__: Estimated time: 10
+2025-12-27 21:00:06 INFO backend.modules.smart_scheduling.time_estimation: Loaded system prompt and task data
+2025-12-27 21:00:11 INFO backend.modules.smart_scheduling.time_estimation: Estimated time: 10
+2025-12-27 21:00:37 INFO backend.modules.smart_scheduling.time_estimation: Loaded system prompt and task data
+2025-12-27 21:00:37 INFO __main__: Estimating time for task: {'Title': 'Reply to vendor invoice clarification email', 'Source': {'Source Type': 'email', 'Source Name': 'Gmail', 'Source Item': 'Hi Ed,\n\nJust following up on invoice INV-4821. Can you please confirm whether line item 3 relates to the December support hours or January? Once confirmed I can finalise processing.\n\nThanks,\nAccounts Payable'}, 'Deadline': '2025-12-28T12:00:00+11:00', 'Priority': 'Low', 'Description': 'Confirm invoice line item detail and reply to accounts team.'}
+2025-12-27 21:00:37 INFO backend.modules.smart_scheduling.time_estimation: Estimated time: 10
+2025-12-27 21:00:37 INFO __main__: Estimating time for task: {'Title': 'Book car service appointment', 'Source': {'Source Type': 'note', 'Source Name': 'Obsidian', 'Source Item': 'Car is due for its 30,000 km service. Need to call dealership or book online sometime next week.'}, 'Deadline': '2026-01-10T17:00:00+11:00', 'Priority': 'Low', 'Description': 'Find a suitable time and book a routine car service.'}
+2025-12-27 21:00:38 INFO backend.modules.smart_scheduling.time_estimation: Estimated time: 45
+2025-12-27 21:00:38 INFO __main__: Estimating time for task: {'Title': 'Triage production alert from monitoring', 'Source': {'Source Type': 'Slack', 'Source Name': '#prod-alerts', 'Source Item': '🚨 Alert: Elevated error rate detected on /api/schedule endpoint. Error rate > 5% for last 10 minutes. Impact currently unknown.'}, 'Deadline': '2025-12-27T20:30:00+11:00', 'Priority': 'High', 'Description': 'Investigate production alert, identify root cause, and determine if action is required.'}
+2025-12-27 21:00:38 INFO backend.modules.smart_scheduling.time_estimation: Estimated time: 60
+2025-12-27 21:00:38 INFO __main__: Estimating time for task: {'Title': 'Refactor time estimation module for readability', 'Source': {'Source Type': 'GitHub', 'Source Name': 'Nornir Repository', 'Source Item': 'Internal note: The time_estimation module has grown organically and could benefit from clearer function boundaries, docstrings, and reduced duplication.'}, 'Deadline': '2026-01-15T17:00:00+11:00', 'Priority': 'Medium', 'Description': 'Clean up and refactor the time estimation code to improve maintainability and clarity.'}
+2025-12-27 21:00:39 INFO backend.modules.smart_scheduling.time_estimation: Estimated time: 60
+2025-12-27 21:00:39 INFO __main__: Estimating time for task: {'Title': 'Read and annotate causal inference lecture notes', 'Source': {'Source Type': 'document', 'Source Name': 'Harvard Online', 'Source Item': 'Week 4 lecture notes covering causal diagrams, backdoor criterion, and identification strategies. Recommended to read before next tutorial.'}, 'Deadline': '2026-01-05T09:00:00+11:00', 'Priority': 'Medium', 'Description': 'Read lecture notes and make personal annotations for study.'}
+2025-12-27 21:00:39 INFO backend.modules.smart_scheduling.time_estimation: Estimated time: 60
+2025-12-27 21:00:39 INFO __main__: Estimating time for task: {'Title': 'Draft outline for personal blog post on local-first LLM tools', 'Source': {'Source Type': 'note', 'Source Name': 'Obsidian', 'Source Item': 'Idea: write about running LLMs locally (Ollama, LM Studio), trade-offs vs cloud, privacy, and performance. This is just an outline, not a full post.'}, 'Deadline': '2026-01-12T17:00:00+11:00', 'Priority': 'Low', 'Description': 'Create a rough outline with key points for a blog post.'}
+2025-12-27 21:00:40 INFO backend.modules.smart_scheduling.time_estimation: Estimated time: 60
+2025-12-27 21:00:40 INFO __main__: Estimating time for task: {'Title': 'Prepare agenda for architecture review meeting', 'Source': {'Source Type': 'calendar', 'Source Name': 'Google Calendar', 'Source Item': 'Architecture review meeting scheduled for Friday 10–11am with platform and data teams. Agenda needs to be circulated in advance.'}, 'Deadline': '2026-01-02T16:00:00+11:00', 'Priority': 'High', 'Description': 'Draft and share a clear agenda for the upcoming architecture review meeting.'}
+2025-12-27 21:00:41 INFO backend.modules.smart_scheduling.time_estimation: Estimated time: 45
+2025-12-27 21:00:41 INFO __main__: Estimating time for task: {'Title': 'Organise photos from holiday trip', 'Source': {'Source Type': 'note', 'Source Name': 'Photos App', 'Source Item': 'Photos from December trip need sorting into albums and deleting obvious duplicates.'}, 'Deadline': '2026-01-20T17:00:00+11:00', 'Priority': 'Low', 'Description': 'Sort, curate, and organise holiday photos.'}
+2025-12-27 21:00:41 INFO backend.modules.smart_scheduling.time_estimation: Estimated time: 60
+2025-12-27 21:02:04 INFO __main__: Loaded system prompt and task data
+2025-12-27 21:12:34 INFO google_auth_oauthlib.flow: "GET /?state=otzLzBZL3r92AUC3gBtO43ZTWzYJFq&code=4/0ATX87lP7wjqY-wTGlX4pVed0czKgjgmLCAqGts6tvzdsfe1Em5ceGfBYfG5FqsfbY1BaMA&scope=https://www.googleapis.com/auth/calendar.readonly HTTP/1.1" 200 65
+2025-12-27 21:12:34 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-27 21:13:50 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-27 21:20:56 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 07:49:13 INFO __main__: Created 13 chunks from calendar data
+2025-12-28 07:51:34 DEBUG __main__: Generated 13 chunks from calendar
+2025-12-28 07:51:34 DEBUG __main__: Chunks: [(datetime.date(2025, 12, 30), datetime.date(2026, 1, 13), '2025-12-30:\n  07:00-07:00 | Leave for school\n  19:00-20:30 | Youth Band\n\n2025-12-31:\n  22:00-22:00 | Go to Bed\n\n2026-01-03:\n  10:00-13:00 | Swedish School\n\n2026-01-06:\n  03:00-03:30 | Wake Back to Bed\n  19:00-20:30 | Youth Band\n\n2026-01-07:\n  03:00-03:30 | Wake Back to Bed\n  22:00-22:00 | Go to Bed\n\n2026-01-09:\n  03:00-03:30 | Wake Back to Bed\n\n2026-01-10:\n  10:00-13:00 | Swedish School\n'), (datetime.date(2026, 1, 13), datetime.date(2026, 1, 27), '2026-01-13:\n  19:00-20:30 | Youth Band\n\n2026-01-14:\n  22:00-22:00 | Go to Bed\n\n2026-01-17:\n  10:00-13:00 | Swedish School\n\n2026-01-20:\n  03:00-03:30 | Wake Back to Bed\n  19:00-20:30 | Youth Band\n\n2026-01-21:\n  03:00-03:30 | Wake Back to Bed\n  20:00-20:50 | Preply lesson - Yuchen C.\n  22:00-22:00 | Go to Bed\n\n2026-01-23:\n  03:00-03:30 | Wake Back to Bed\n\n2026-01-24:\n  10:00-13:00 | Swedish School\n'), (datetime.date(2026, 1, 27), datetime.date(2026, 2, 10), "2026-01-27:\n  07:00-07:00 | Leave for school\n  19:00-20:30 | Youth Band\n\n2026-01-28:\n  20:00-20:50 | Preply lesson - Yuchen C.\n  22:00-22:00 | Go to Bed\n\n2026-01-31:\n  10:00-13:00 | Swedish School\n\n2026-02-03:\n  03:00-03:30 | Wake Back to Bed\n  19:00-20:30 | Youth Band\n\n2026-02-04:\n  03:00-03:30 | Wake Back to Bed\n  20:00-20:50 | Preply lesson - Yuchen C.\n  22:00-22:00 | Go to Bed\n\n2026-02-05:\n  20:00-20:50 | Preply lesson - Yuchen C.\n\n2026-02-06:\n  00:00-00:00 | Janes Graces Dad's birthday\n  03:00-03:30 | Wake Back to Bed\n\n2026-02-07:\n  10:00-13:00 | Swedish School\n"), (datetime.date(2026, 2, 10), datetime.date(2026, 2, 24), '2026-02-10:\n  19:00-20:30 | Youth Band\n\n2026-02-11:\n  22:00-22:00 | Go to Bed\n\n2026-02-14:\n  10:00-13:00 | Swedish School\n\n2026-02-17:\n  03:00-03:30 | Wake Back to Bed\n  19:00-20:30 | Youth Band\n\n2026-02-18:\n  03:00-03:30 | Wake Back to Bed\n  22:00-22:00 | Go to Bed\n\n2026-02-20:\n  03:00-03:30 | Wake Back to Bed\n\n2026-02-21:\n  10:00-13:00 | Swedish School\n'), (datetime.date(2026, 2, 24), datetime.date(2026, 3, 10), '2026-02-24:\n  07:00-07:00 | Leave for school\n  19:00-20:30 | Youth Band\n\n2026-02-25:\n  22:00-22:00 | Go to Bed\n\n2026-02-28:\n  10:00-13:00 | Swedish School\n\n2026-03-03:\n  03:00-03:30 | Wake Back to Bed\n  19:00-20:30 | Youth Band\n\n2026-03-04:\n  03:00-03:30 | Wake Back to Bed\n  22:00-22:00 | Go to Bed\n\n2026-03-06:\n  03:00-03:30 | Wake Back to Bed\n\n2026-03-07:\n  10:00-13:00 | Swedish School\n'), (datetime.date(2026, 3, 10), datetime.date(2026, 3, 24), '2026-03-10:\n  19:00-20:30 | Youth Band\n\n2026-03-11:\n  22:00-22:00 | Go to Bed\n\n2026-03-14:\n  10:00-13:00 | Swedish School\n\n2026-03-17:\n  03:00-03:30 | Wake Back to Bed\n  19:00-20:30 | Youth Band\n\n2026-03-18:\n  03:00-03:30 | Wake Back to Bed\n  22:00-22:00 | Go to Bed\n\n2026-03-20:\n  03:00-03:30 | Wake Back to Bed\n\n2026-03-21:\n  10:00-13:00 | Swedish School\n'), (datetime.date(2026, 3, 24), datetime.date(2026, 4, 7), '2026-03-24:\n  19:00-20:30 | Youth Band\n\n2026-03-25:\n  22:00-22:00 | Go to Bed\n\n2026-03-28:\n  10:00-13:00 | Swedish School\n\n2026-03-31:\n  03:00-03:30 | Wake Back to Bed\n  07:00-07:00 | Leave for school\n  19:00-20:30 | Youth Band\n\n2026-04-01:\n  03:00-03:30 | Wake Back to Bed\n  22:00-22:00 | Go to Bed\n\n2026-04-03:\n  03:00-03:30 | Wake Back to Bed\n\n2026-04-04:\n  10:00-13:00 | Swedish School\n'), (datetime.date(2026, 4, 7), datetime.date(2026, 4, 21), '2026-04-07:\n  19:00-20:30 | Youth Band\n\n2026-04-08:\n  22:00-22:00 | Go to Bed\n\n2026-04-11:\n  10:00-13:00 | Swedish School\n\n2026-04-14:\n  03:00-03:30 | Wake Back to Bed\n  19:00-20:30 | Youth Band\n\n2026-04-15:\n  03:00-03:30 | Wake Back to Bed\n  22:00-22:00 | Go to Bed\n\n2026-04-17:\n  03:00-03:30 | Wake Back to Bed\n\n2026-04-18:\n  10:00-13:00 | Swedish School\n'), (datetime.date(2026, 4, 21), datetime.date(2026, 5, 5), '2026-04-21:\n  19:00-20:30 | Youth Band\n\n2026-04-22:\n  22:00-22:00 | Go to Bed\n\n2026-04-25:\n  10:00-13:00 | Swedish School\n\n2026-04-28:\n  03:00-03:30 | Wake Back to Bed\n  07:00-07:00 | Leave for school\n  19:00-20:30 | Youth Band\n\n2026-04-29:\n  03:00-03:30 | Wake Back to Bed\n  22:00-22:00 | Go to Bed\n\n2026-05-01:\n  03:00-03:30 | Wake Back to Bed\n\n2026-05-02:\n  10:00-13:00 | Swedish School\n'), (datetime.date(2026, 5, 5), datetime.date(2026, 5, 19), '2026-05-05:\n  19:00-20:30 | Youth Band\n\n2026-05-06:\n  22:00-22:00 | Go to Bed\n\n2026-05-09:\n  10:00-13:00 | Swedish School\n\n2026-05-12:\n  03:00-03:30 | Wake Back to Bed\n  19:00-20:30 | Youth Band\n\n2026-05-13:\n  03:00-03:30 | Wake Back to Bed\n  22:00-22:00 | Go to Bed\n\n2026-05-15:\n  03:00-03:30 | Wake Back to Bed\n\n2026-05-16:\n  10:00-13:00 | Swedish School\n'), (datetime.date(2026, 5, 19), datetime.date(2026, 6, 2), '2026-05-19:\n  19:00-20:30 | Youth Band\n\n2026-05-20:\n  22:00-22:00 | Go to Bed\n\n2026-05-23:\n  10:00-13:00 | Swedish School\n\n2026-05-26:\n  03:00-03:30 | Wake Back to Bed\n  07:00-07:00 | Leave for school\n  19:00-20:30 | Youth Band\n\n2026-05-27:\n  03:00-03:30 | Wake Back to Bed\n  22:00-22:00 | Go to Bed\n\n2026-05-29:\n  03:00-03:30 | Wake Back to Bed\n\n2026-05-30:\n  10:00-13:00 | Swedish School\n'), (datetime.date(2026, 6, 2), datetime.date(2026, 6, 16), '2026-06-02:\n  19:00-20:30 | Youth Band\n\n2026-06-03:\n  22:00-22:00 | Go to Bed\n\n2026-06-06:\n  10:00-13:00 | Swedish School\n\n2026-06-09:\n  03:00-03:30 | Wake Back to Bed\n  19:00-20:30 | Youth Band\n\n2026-06-10:\n  03:00-03:30 | Wake Back to Bed\n  22:00-22:00 | Go to Bed\n\n2026-06-12:\n  03:00-03:30 | Wake Back to Bed\n\n2026-06-13:\n  10:00-13:00 | Swedish School\n'), (datetime.date(2026, 6, 16), datetime.date(2026, 6, 30), '2026-06-16:\n  19:00-20:30 | Youth Band\n\n2026-06-17:\n  22:00-22:00 | Go to Bed\n\n2026-06-20:\n  10:00-13:00 | Swedish School\n\n2026-06-22:\n  00:00-00:00 | Happy birthday!\n\n2026-06-23:\n  03:00-03:30 | Wake Back to Bed\n  19:00-20:30 | Youth Band\n\n2026-06-24:\n  03:00-03:30 | Wake Back to Bed\n  22:00-22:00 | Go to Bed\n')]
+2025-12-28 08:00:40 INFO __main__: Loaded system prompt and task data
+2025-12-28 08:00:40 INFO __main__: Estimating and enriching 8 tasks
+2025-12-28 08:00:45 INFO __main__: Estimated time: 10
+2025-12-28 08:00:45 INFO __main__: Estimated time: 30
+2025-12-28 08:00:46 INFO __main__: Estimated time: 60
+2025-12-28 08:00:47 INFO __main__: Estimated time: 90
+2025-12-28 08:00:47 INFO __main__: Estimated time: 60
+2025-12-28 08:00:48 INFO __main__: Estimated time: 60
+2025-12-28 08:00:49 INFO __main__: Estimated time: 45
+2025-12-28 08:00:49 INFO __main__: Estimated time: 60
+2025-12-28 08:00:49 INFO __main__: Saved enriched tasks to /Users/goose/Dev/Magnesium/Nornir/backend/stores/tasks_with_estimates.json
+2025-12-28 08:06:07 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:06:17 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:07:54 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:08:11 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:08:11 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:15:02 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:15:02 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:15:16 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:15:16 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:15:38 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:15:38 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:15:39 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:15:45 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:15:45 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:15:46 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:16:08 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:16:08 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:16:08 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:17:00 INFO __main__: Loaded system prompt and task data
+2025-12-28 08:17:00 INFO __main__: Estimating and enriching 8 tasks
+2025-12-28 08:17:02 INFO __main__: Estimated time: 10
+2025-12-28 08:17:02 INFO __main__: Estimated time: 30
+2025-12-28 08:17:03 INFO __main__: Estimated time: 60
+2025-12-28 08:17:03 INFO __main__: Estimated time: 60
+2025-12-28 08:17:04 INFO __main__: Estimated time: 60
+2025-12-28 08:17:05 INFO __main__: Estimated time: 60
+2025-12-28 08:17:05 INFO __main__: Estimated time: 45
+2025-12-28 08:17:06 INFO __main__: Estimated time: 60
+2025-12-28 08:17:06 INFO __main__: Saved enriched tasks to /Users/goose/Dev/Magnesium/Nornir/backend/stores/tasks_with_estimates.json
+2025-12-28 08:17:15 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:17:15 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:17:17 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:17:32 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:17:32 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:17:32 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:18:10 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:18:10 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:18:10 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:18:10 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:19:20 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:19:20 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:19:22 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:19:22 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:20:48 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:20:48 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:20:51 INFO __main__: Task fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:20:51 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:22:37 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:22:37 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:22:38 INFO __main__: Task fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:23:30 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:23:30 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:23:30 INFO __main__: Task fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:23:30 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:23:32 INFO __main__: Task fits in window 2026-01-13 -> 2026-01-27
+2025-12-28 08:23:32 INFO __main__: Evaluating calendar window 2026-01-27 -> 2026-02-10
+2025-12-28 08:23:33 INFO __main__: Task fits in window 2026-01-27 -> 2026-02-10
+2025-12-28 08:23:33 INFO __main__: Evaluating calendar window 2026-02-10 -> 2026-02-24
+2025-12-28 08:23:34 INFO __main__: Task fits in window 2026-02-10 -> 2026-02-24
+2025-12-28 08:23:34 INFO __main__: Evaluating calendar window 2026-02-24 -> 2026-03-10
+2025-12-28 08:23:36 INFO __main__: Task fits in window 2026-02-24 -> 2026-03-10
+2025-12-28 08:23:36 INFO __main__: Evaluating calendar window 2026-03-10 -> 2026-03-24
+2025-12-28 08:24:07 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:24:07 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:24:08 INFO __main__: Task fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:24:08 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:24:08 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:24:09 INFO __main__: Task fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:24:09 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:24:09 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:24:09 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:24:09 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:24:11 INFO __main__: Task does not fit in window 2026-01-13 -> 2026-01-27
+2025-12-28 08:24:11 INFO __main__: Evaluating calendar window 2026-01-27 -> 2026-02-10
+2025-12-28 08:24:40 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:24:40 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:24:42 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:24:42 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:24:43 INFO __main__: Task fits in window 2026-01-13 -> 2026-01-27
+2025-12-28 08:24:43 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:24:43 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:24:45 INFO __main__: Task fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:24:45 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:24:45 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:24:45 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:24:45 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:24:47 INFO __main__: Task does not fit in window 2026-01-13 -> 2026-01-27
+2025-12-28 08:24:47 INFO __main__: Evaluating calendar window 2026-01-27 -> 2026-02-10
+2025-12-28 08:24:48 INFO __main__: Task fits in window 2026-01-27 -> 2026-02-10
+2025-12-28 08:24:48 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:24:48 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:24:49 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:24:49 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:24:51 INFO __main__: Task fits in window 2026-01-13 -> 2026-01-27
+2025-12-28 08:24:51 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:24:51 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:24:52 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:24:52 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:25:35 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:25:35 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:25:36 INFO __main__: Task fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:25:36 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:25:37 INFO __main__: Task fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:25:37 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:25:38 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:25:38 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:25:39 INFO __main__: Task does not fit in window 2026-01-13 -> 2026-01-27
+2025-12-28 08:25:39 INFO __main__: Evaluating calendar window 2026-01-27 -> 2026-02-10
+2025-12-28 08:25:40 INFO __main__: Task does not fit in window 2026-01-27 -> 2026-02-10
+2025-12-28 08:25:40 INFO __main__: Evaluating calendar window 2026-02-10 -> 2026-02-24
+2025-12-28 08:25:45 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:25:45 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:25:47 INFO __main__: Task fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:25:47 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:25:47 INFO __main__: Task fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:25:47 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:25:48 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:25:48 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:25:49 INFO __main__: Task fits in window 2026-01-13 -> 2026-01-27
+2025-12-28 08:25:49 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:25:50 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:25:50 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:25:52 INFO __main__: Task fits in window 2026-01-13 -> 2026-01-27
+2025-12-28 08:25:52 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:25:53 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:25:53 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:25:54 INFO __main__: Task does not fit in window 2026-01-13 -> 2026-01-27
+2025-12-28 08:25:54 INFO __main__: Evaluating calendar window 2026-01-27 -> 2026-02-10
+2025-12-28 08:25:55 INFO __main__: Task does not fit in window 2026-01-27 -> 2026-02-10
+2025-12-28 08:25:55 INFO __main__: Evaluating calendar window 2026-02-10 -> 2026-02-24
+2025-12-28 08:25:57 INFO __main__: Task does not fit in window 2026-02-10 -> 2026-02-24
+2025-12-28 08:25:57 INFO __main__: Evaluating calendar window 2026-02-24 -> 2026-03-10
+2025-12-28 08:25:58 INFO __main__: Task does not fit in window 2026-02-24 -> 2026-03-10
+2025-12-28 08:25:58 INFO __main__: Evaluating calendar window 2026-03-10 -> 2026-03-24
+2025-12-28 08:25:59 INFO __main__: Task does not fit in window 2026-03-10 -> 2026-03-24
+2025-12-28 08:25:59 INFO __main__: Evaluating calendar window 2026-03-24 -> 2026-04-07
+2025-12-28 08:26:00 INFO __main__: Task does not fit in window 2026-03-24 -> 2026-04-07
+2025-12-28 08:26:00 INFO __main__: Evaluating calendar window 2026-04-07 -> 2026-04-21
+2025-12-28 08:26:01 INFO __main__: Task does not fit in window 2026-04-07 -> 2026-04-21
+2025-12-28 08:26:01 INFO __main__: Evaluating calendar window 2026-04-21 -> 2026-05-05
+2025-12-28 08:26:44 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:26:44 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:26:44 INFO __main__: Task: Reply to vendor invoice clarification email
+2025-12-28 08:26:45 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:26:45 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:26:45 INFO __main__: Task: Reply to vendor invoice clarification email
+2025-12-28 08:26:47 INFO __main__: Task fits in window 2026-01-13 -> 2026-01-27
+2025-12-28 08:26:47 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:26:47 INFO __main__: Task: Book car service appointment
+2025-12-28 08:26:48 INFO __main__: Task fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:26:48 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:26:48 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:26:49 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:26:49 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:26:49 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:26:50 INFO __main__: Task does not fit in window 2026-01-13 -> 2026-01-27
+2025-12-28 08:26:50 INFO __main__: Evaluating calendar window 2026-01-27 -> 2026-02-10
+2025-12-28 08:26:50 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:26:51 INFO __main__: Task does not fit in window 2026-01-27 -> 2026-02-10
+2025-12-28 08:26:51 INFO __main__: Evaluating calendar window 2026-02-10 -> 2026-02-24
+2025-12-28 08:26:51 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:26:52 INFO __main__: Task does not fit in window 2026-02-10 -> 2026-02-24
+2025-12-28 08:26:52 INFO __main__: Evaluating calendar window 2026-02-24 -> 2026-03-10
+2025-12-28 08:26:52 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:26:54 INFO __main__: Task does not fit in window 2026-02-24 -> 2026-03-10
+2025-12-28 08:26:54 INFO __main__: Evaluating calendar window 2026-03-10 -> 2026-03-24
+2025-12-28 08:26:54 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:29:03 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:29:03 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:29:03 INFO __main__: Task: Reply to vendor invoice clarification email
+2025-12-28 08:29:04 INFO __main__: Task fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:29:04 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:29:04 INFO __main__: Task: Book car service appointment
+2025-12-28 08:29:05 INFO __main__: Task fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:29:05 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:29:05 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:29:06 INFO __main__: Task does not fit in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:29:06 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:29:06 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:29:07 INFO __main__: Task does not fit in window 2026-01-13 -> 2026-01-27
+2025-12-28 08:29:07 INFO __main__: Evaluating calendar window 2026-01-27 -> 2026-02-10
+2025-12-28 08:29:07 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:30:23 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:30:23 INFO __main__: Trivially fits - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially fits - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially fits - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially fits - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially fits - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially does not fit - skipping LLM
+2025-12-28 08:30:23 INFO __main__: Trivially fits - skipping LLM
+2025-12-28 08:33:16 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:33:16 INFO __main__: Task: Reply to vendor invoice clarification email
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:33:16 INFO __main__: Task: Book car service appointment
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:33:16 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:33:16 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-01-27 -> 2026-02-10
+2025-12-28 08:33:16 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-02-10 -> 2026-02-24
+2025-12-28 08:33:16 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-02-24 -> 2026-03-10
+2025-12-28 08:33:16 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-03-10 -> 2026-03-24
+2025-12-28 08:33:16 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-03-24 -> 2026-04-07
+2025-12-28 08:33:16 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-04-07 -> 2026-04-21
+2025-12-28 08:33:16 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-04-21 -> 2026-05-05
+2025-12-28 08:33:16 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-05-05 -> 2026-05-19
+2025-12-28 08:33:16 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-05-19 -> 2026-06-02
+2025-12-28 08:33:16 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-06-02 -> 2026-06-16
+2025-12-28 08:33:16 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-06-16 -> 2026-06-30
+2025-12-28 08:33:16 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:33:16 INFO __main__: Task: Refactor time estimation module for readability
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:33:16 INFO __main__: Task: Read and annotate causal inference lecture notes
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:33:16 INFO __main__: Task: Draft outline for personal blog post on local-first LLM tools
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:33:16 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:33:16 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-01-27 -> 2026-02-10
+2025-12-28 08:33:16 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-02-10 -> 2026-02-24
+2025-12-28 08:33:16 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-02-24 -> 2026-03-10
+2025-12-28 08:33:16 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-03-10 -> 2026-03-24
+2025-12-28 08:33:16 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-03-24 -> 2026-04-07
+2025-12-28 08:33:16 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-04-07 -> 2026-04-21
+2025-12-28 08:33:16 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-04-21 -> 2026-05-05
+2025-12-28 08:33:16 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-05-05 -> 2026-05-19
+2025-12-28 08:33:16 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-05-19 -> 2026-06-02
+2025-12-28 08:33:16 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-06-02 -> 2026-06-16
+2025-12-28 08:33:16 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2026-06-16 -> 2026-06-30
+2025-12-28 08:33:16 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:16 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:33:16 INFO __main__: Task: Organise photos from holiday trip
+2025-12-28 08:33:55 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:33:55 INFO __main__: Task: Reply to vendor invoice clarification email
+2025-12-28 08:33:55 INFO __main__: Task estimated time 10 <= 15 minutes, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:33:55 INFO __main__: Task: Book car service appointment
+2025-12-28 08:33:55 INFO __main__: Window is 14 days and task priority is low, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:33:55 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:55 INFO __main__: Task deadline 2025-12-27 is before window end 2026-01-13 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:33:55 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:55 INFO __main__: Task deadline 2025-12-27 is before window end 2026-01-27 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-01-27 -> 2026-02-10
+2025-12-28 08:33:55 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:55 INFO __main__: Task deadline 2025-12-27 is before window end 2026-02-10 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-02-10 -> 2026-02-24
+2025-12-28 08:33:55 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:55 INFO __main__: Task deadline 2025-12-27 is before window end 2026-02-24 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-02-24 -> 2026-03-10
+2025-12-28 08:33:55 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:55 INFO __main__: Task deadline 2025-12-27 is before window end 2026-03-10 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-03-10 -> 2026-03-24
+2025-12-28 08:33:55 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:55 INFO __main__: Task deadline 2025-12-27 is before window end 2026-03-24 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-03-24 -> 2026-04-07
+2025-12-28 08:33:55 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:55 INFO __main__: Task deadline 2025-12-27 is before window end 2026-04-07 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-04-07 -> 2026-04-21
+2025-12-28 08:33:55 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:55 INFO __main__: Task deadline 2025-12-27 is before window end 2026-04-21 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-04-21 -> 2026-05-05
+2025-12-28 08:33:55 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:55 INFO __main__: Task deadline 2025-12-27 is before window end 2026-05-05 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-05-05 -> 2026-05-19
+2025-12-28 08:33:55 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:55 INFO __main__: Task deadline 2025-12-27 is before window end 2026-05-19 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-05-19 -> 2026-06-02
+2025-12-28 08:33:55 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:55 INFO __main__: Task deadline 2025-12-27 is before window end 2026-06-02 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-06-02 -> 2026-06-16
+2025-12-28 08:33:55 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:55 INFO __main__: Task deadline 2025-12-27 is before window end 2026-06-16 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-06-16 -> 2026-06-30
+2025-12-28 08:33:55 INFO __main__: Task: Triage production alert from monitoring
+2025-12-28 08:33:55 INFO __main__: Task deadline 2025-12-27 is before window end 2026-06-30 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:33:55 INFO __main__: Task: Refactor time estimation module for readability
+2025-12-28 08:33:55 INFO __main__: Window is 14 days and task priority is medium, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:33:55 INFO __main__: Task: Read and annotate causal inference lecture notes
+2025-12-28 08:33:55 INFO __main__: Window is 14 days and task priority is medium, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:33:55 INFO __main__: Task: Draft outline for personal blog post on local-first LLM tools
+2025-12-28 08:33:55 INFO __main__: Window is 14 days and task priority is low, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:33:55 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:55 INFO __main__: Task deadline 2026-01-02 is before window end 2026-01-13 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-01-13 -> 2026-01-27
+2025-12-28 08:33:55 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:55 INFO __main__: Task deadline 2026-01-02 is before window end 2026-01-27 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-01-27 -> 2026-02-10
+2025-12-28 08:33:55 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:55 INFO __main__: Task deadline 2026-01-02 is before window end 2026-02-10 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-02-10 -> 2026-02-24
+2025-12-28 08:33:55 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:55 INFO __main__: Task deadline 2026-01-02 is before window end 2026-02-24 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-02-24 -> 2026-03-10
+2025-12-28 08:33:55 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:55 INFO __main__: Task deadline 2026-01-02 is before window end 2026-03-10 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-03-10 -> 2026-03-24
+2025-12-28 08:33:55 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:55 INFO __main__: Task deadline 2026-01-02 is before window end 2026-03-24 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-03-24 -> 2026-04-07
+2025-12-28 08:33:55 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:55 INFO __main__: Task deadline 2026-01-02 is before window end 2026-04-07 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-04-07 -> 2026-04-21
+2025-12-28 08:33:55 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:55 INFO __main__: Task deadline 2026-01-02 is before window end 2026-04-21 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-04-21 -> 2026-05-05
+2025-12-28 08:33:55 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:55 INFO __main__: Task deadline 2026-01-02 is before window end 2026-05-05 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-05-05 -> 2026-05-19
+2025-12-28 08:33:55 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:55 INFO __main__: Task deadline 2026-01-02 is before window end 2026-05-19 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-05-19 -> 2026-06-02
+2025-12-28 08:33:55 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:55 INFO __main__: Task deadline 2026-01-02 is before window end 2026-06-02 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-06-02 -> 2026-06-16
+2025-12-28 08:33:55 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:55 INFO __main__: Task deadline 2026-01-02 is before window end 2026-06-16 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2026-06-16 -> 2026-06-30
+2025-12-28 08:33:55 INFO __main__: Task: Prepare agenda for architecture review meeting
+2025-12-28 08:33:55 INFO __main__: Task deadline 2026-01-02 is before window end 2026-06-30 and priority is high, trivially fits
+2025-12-28 08:33:55 INFO __main__: Evaluating calendar window 2025-12-30 -> 2026-01-13
+2025-12-28 08:33:55 INFO __main__: Task: Organise photos from holiday trip
+2025-12-28 08:33:55 INFO __main__: Window is 14 days and task priority is low, trivially fits
+2025-12-28 08:37:08 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:37:08 INFO __main__: Placing task: Reply to vendor invoice clarification email
+2025-12-28 08:37:08 INFO __main__: Task estimated time 10 <= 15 minutes, trivially fits
+2025-12-28 08:37:08 INFO __main__: Task 'Reply to vendor invoice clarification email' fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:37:08 INFO __main__: Placing task: Book car service appointment
+2025-12-28 08:37:08 INFO __main__: Window is 14 days and task priority is low, trivially fits
+2025-12-28 08:37:08 INFO __main__: Task 'Book car service appointment' fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:37:08 INFO __main__: Placing task: Triage production alert from monitoring
+2025-12-28 08:37:08 INFO __main__: Task deadline 2025-12-27 is before window start 2025-12-30, cannot fit
+2025-12-28 08:37:08 INFO __main__: Task deadline 2025-12-27 is before window start 2026-01-13, cannot fit
+2025-12-28 08:37:08 INFO __main__: Task deadline 2025-12-27 is before window start 2026-01-27, cannot fit
+2025-12-28 08:37:08 INFO __main__: Task deadline 2025-12-27 is before window start 2026-02-10, cannot fit
+2025-12-28 08:37:08 INFO __main__: Task deadline 2025-12-27 is before window start 2026-02-24, cannot fit
+2025-12-28 08:37:08 INFO __main__: Task deadline 2025-12-27 is before window start 2026-03-10, cannot fit
+2025-12-28 08:37:08 INFO __main__: Task deadline 2025-12-27 is before window start 2026-03-24, cannot fit
+2025-12-28 08:37:08 INFO __main__: Task deadline 2025-12-27 is before window start 2026-04-07, cannot fit
+2025-12-28 08:37:08 INFO __main__: Task deadline 2025-12-27 is before window start 2026-04-21, cannot fit
+2025-12-28 08:37:08 INFO __main__: Task deadline 2025-12-27 is before window start 2026-05-05, cannot fit
+2025-12-28 08:37:08 INFO __main__: Task deadline 2025-12-27 is before window start 2026-05-19, cannot fit
+2025-12-28 08:37:08 INFO __main__: Task deadline 2025-12-27 is before window start 2026-06-02, cannot fit
+2025-12-28 08:37:08 INFO __main__: Task deadline 2025-12-27 is before window start 2026-06-16, cannot fit
+2025-12-28 08:37:08 WARNING __main__: Task 'Triage production alert from monitoring' did not fit in any window
+2025-12-28 08:37:08 INFO __main__: Placing task: Refactor time estimation module for readability
+2025-12-28 08:37:08 INFO __main__: Window is 14 days and task priority is medium, trivially fits
+2025-12-28 08:37:08 INFO __main__: Task 'Refactor time estimation module for readability' fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:37:08 INFO __main__: Placing task: Read and annotate causal inference lecture notes
+2025-12-28 08:37:08 INFO __main__: Window is 14 days and task priority is medium, trivially fits
+2025-12-28 08:37:08 INFO __main__: Task 'Read and annotate causal inference lecture notes' fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:37:08 INFO __main__: Placing task: Draft outline for personal blog post on local-first LLM tools
+2025-12-28 08:37:08 INFO __main__: Window is 14 days and task priority is low, trivially fits
+2025-12-28 08:37:08 INFO __main__: Task 'Draft outline for personal blog post on local-first LLM tools' fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:37:08 INFO __main__: Placing task: Prepare agenda for architecture review meeting
+2025-12-28 08:37:14 ERROR __main__: Invalid LLM response, defaulting to reject: Expecting value: line 1 column 1 (char 0)
+2025-12-28 08:37:14 INFO __main__: LLM score for task 'Prepare agenda for architecture review meeting': fit=False confidence=0.00 strain=1.00
+2025-12-28 08:37:14 INFO __main__: Task deadline 2026-01-02 is before window start 2026-01-13, cannot fit
+2025-12-28 08:37:14 INFO __main__: Task deadline 2026-01-02 is before window start 2026-01-27, cannot fit
+2025-12-28 08:37:14 INFO __main__: Task deadline 2026-01-02 is before window start 2026-02-10, cannot fit
+2025-12-28 08:37:14 INFO __main__: Task deadline 2026-01-02 is before window start 2026-02-24, cannot fit
+2025-12-28 08:37:14 INFO __main__: Task deadline 2026-01-02 is before window start 2026-03-10, cannot fit
+2025-12-28 08:37:14 INFO __main__: Task deadline 2026-01-02 is before window start 2026-03-24, cannot fit
+2025-12-28 08:37:14 INFO __main__: Task deadline 2026-01-02 is before window start 2026-04-07, cannot fit
+2025-12-28 08:37:14 INFO __main__: Task deadline 2026-01-02 is before window start 2026-04-21, cannot fit
+2025-12-28 08:37:14 INFO __main__: Task deadline 2026-01-02 is before window start 2026-05-05, cannot fit
+2025-12-28 08:37:14 INFO __main__: Task deadline 2026-01-02 is before window start 2026-05-19, cannot fit
+2025-12-28 08:37:14 INFO __main__: Task deadline 2026-01-02 is before window start 2026-06-02, cannot fit
+2025-12-28 08:37:14 INFO __main__: Task deadline 2026-01-02 is before window start 2026-06-16, cannot fit
+2025-12-28 08:37:14 WARNING __main__: Task 'Prepare agenda for architecture review meeting' did not fit in any window
+2025-12-28 08:37:14 INFO __main__: Placing task: Organise photos from holiday trip
+2025-12-28 08:37:14 INFO __main__: Window is 14 days and task priority is low, trivially fits
+2025-12-28 08:37:14 INFO __main__: Task 'Organise photos from holiday trip' fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:39:54 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:39:54 INFO __main__: Placing task: Reply to vendor invoice clarification email
+2025-12-28 08:39:54 INFO __main__: Task estimated time 10 <= 15 minutes, trivially fits
+2025-12-28 08:39:54 INFO __main__: Task 'Reply to vendor invoice clarification email' fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:39:54 INFO __main__: Placing task: Book car service appointment
+2025-12-28 08:39:54 INFO __main__: Window is 14 days and task priority is low, trivially fits
+2025-12-28 08:39:54 INFO __main__: Task 'Book car service appointment' fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:39:54 INFO __main__: Placing task: Triage production alert from monitoring
+2025-12-28 08:39:54 INFO __main__: Task deadline 2025-12-27 is before window start 2025-12-30, cannot fit
+2025-12-28 08:39:54 INFO __main__: Task deadline 2025-12-27 is before window start 2026-01-13, cannot fit
+2025-12-28 08:39:54 INFO __main__: Task deadline 2025-12-27 is before window start 2026-01-27, cannot fit
+2025-12-28 08:39:54 INFO __main__: Task deadline 2025-12-27 is before window start 2026-02-10, cannot fit
+2025-12-28 08:39:54 INFO __main__: Task deadline 2025-12-27 is before window start 2026-02-24, cannot fit
+2025-12-28 08:39:54 INFO __main__: Task deadline 2025-12-27 is before window start 2026-03-10, cannot fit
+2025-12-28 08:39:54 INFO __main__: Task deadline 2025-12-27 is before window start 2026-03-24, cannot fit
+2025-12-28 08:39:54 INFO __main__: Task deadline 2025-12-27 is before window start 2026-04-07, cannot fit
+2025-12-28 08:39:54 INFO __main__: Task deadline 2025-12-27 is before window start 2026-04-21, cannot fit
+2025-12-28 08:39:54 INFO __main__: Task deadline 2025-12-27 is before window start 2026-05-05, cannot fit
+2025-12-28 08:39:54 INFO __main__: Task deadline 2025-12-27 is before window start 2026-05-19, cannot fit
+2025-12-28 08:39:54 INFO __main__: Task deadline 2025-12-27 is before window start 2026-06-02, cannot fit
+2025-12-28 08:39:54 INFO __main__: Task deadline 2025-12-27 is before window start 2026-06-16, cannot fit
+2025-12-28 08:39:54 WARNING __main__: Task 'Triage production alert from monitoring' did not fit in any window
+2025-12-28 08:39:54 INFO __main__: Placing task: Refactor time estimation module for readability
+2025-12-28 08:39:54 INFO __main__: Window is 14 days and task priority is medium, trivially fits
+2025-12-28 08:39:54 INFO __main__: Task 'Refactor time estimation module for readability' fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:39:54 INFO __main__: Placing task: Read and annotate causal inference lecture notes
+2025-12-28 08:39:54 INFO __main__: Window is 14 days and task priority is medium, trivially fits
+2025-12-28 08:39:54 INFO __main__: Task 'Read and annotate causal inference lecture notes' fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:39:54 INFO __main__: Placing task: Draft outline for personal blog post on local-first LLM tools
+2025-12-28 08:39:54 INFO __main__: Window is 14 days and task priority is low, trivially fits
+2025-12-28 08:39:54 INFO __main__: Task 'Draft outline for personal blog post on local-first LLM tools' fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:39:54 INFO __main__: Placing task: Prepare agenda for architecture review meeting
+2025-12-28 08:39:56 INFO __main__: LLM score for task 'Prepare agenda for architecture review meeting': fit=True confidence=0.95 strain=0.30
+2025-12-28 08:39:56 INFO __main__: Task 'Prepare agenda for architecture review meeting' fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:39:56 INFO __main__: Placing task: Organise photos from holiday trip
+2025-12-28 08:39:56 INFO __main__: Window is 14 days and task priority is low, trivially fits
+2025-12-28 08:39:56 INFO __main__: Task 'Organise photos from holiday trip' fits in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:41:24 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 08:43:05 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 08:43:05 INFO __main__: Starting Nornir scheduling run
+2025-12-28 08:43:39 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 08:43:39 INFO __main__: Starting Nornir scheduling run
+2025-12-28 08:44:13 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 08:44:13 INFO __main__: Starting Nornir scheduling run
+2025-12-28 08:44:21 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 08:44:27 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 08:44:27 INFO __main__: Starting Nornir scheduling run
+2025-12-28 08:44:32 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 08:44:32 INFO __main__: Starting Nornir scheduling run
+2025-12-28 08:44:47 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 08:44:47 INFO __main__: Starting Nornir scheduling run
+2025-12-28 08:45:00 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 08:45:14 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 08:45:14 INFO __main__: Starting Nornir scheduling run
+2025-12-28 08:47:29 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 08:47:29 INFO __main__: Starting Nornir scheduling run
+2025-12-28 08:48:35 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 08:48:35 INFO __main__: Starting Nornir scheduling run
+2025-12-28 08:48:35 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 08:48:41 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 10
+2025-12-28 08:48:41 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 30
+2025-12-28 08:48:42 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 08:48:43 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 08:48:43 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 08:48:44 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 08:48:44 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 45
+2025-12-28 08:48:45 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 08:48:45 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 08:48:45 INFO __main__: Scheduling task: Reply to vendor invoice clarification email
+2025-12-28 08:48:45 INFO __main__: Task 'Reply to vendor invoice clarification email' placed in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:48:45 INFO __main__: Scheduling task: Book car service appointment
+2025-12-28 08:48:45 INFO __main__: Task 'Book car service appointment' placed in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:48:45 INFO __main__: Scheduling task: Triage production alert from monitoring
+2025-12-28 08:48:45 WARNING __main__: No suitable window found for task: Triage production alert from monitoring
+2025-12-28 08:48:45 INFO __main__: Scheduling task: Refactor time estimation module for readability
+2025-12-28 08:48:45 INFO __main__: Task 'Refactor time estimation module for readability' placed in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:48:45 INFO __main__: Scheduling task: Read and annotate causal inference lecture notes
+2025-12-28 08:48:45 INFO __main__: Task 'Read and annotate causal inference lecture notes' placed in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:48:45 INFO __main__: Scheduling task: Draft outline for personal blog post on local-first LLM tools
+2025-12-28 08:48:45 INFO __main__: Task 'Draft outline for personal blog post on local-first LLM tools' placed in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:48:45 INFO __main__: Scheduling task: Prepare agenda for architecture review meeting
+2025-12-28 08:48:48 INFO __main__: Task 'Prepare agenda for architecture review meeting' placed in window 2025-12-30 -> 2026-01-13
+2025-12-28 08:48:48 INFO __main__: Scheduling task: Organise photos from holiday trip
+2025-12-28 08:48:48 INFO __main__: Task 'Organise photos from holiday trip' placed in window 2025-12-30 -> 2026-01-13
+2025-12-28 10:53:10 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 10:53:10 INFO __main__: Starting Nornir scheduling run
+2025-12-28 10:53:10 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 10:53:15 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 10
+2025-12-28 10:53:16 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 30
+2025-12-28 10:53:17 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 10:53:17 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 10:53:18 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 10:53:19 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 10:53:19 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 45
+2025-12-28 10:53:20 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 10:53:20 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 10:53:20 INFO __main__: Scheduling task: Reply to vendor invoice clarification email
+2025-12-28 10:53:20 INFO __main__: Task 'Reply to vendor invoice clarification email' placed in window 2025-12-30 -> 2026-01-13
+2025-12-28 10:53:20 INFO __main__: Scheduling task: Book car service appointment
+2025-12-28 10:53:20 INFO __main__: Task 'Book car service appointment' placed in window 2025-12-30 -> 2026-01-13
+2025-12-28 10:53:20 INFO __main__: Scheduling task: Triage production alert from monitoring
+2025-12-28 10:53:20 WARNING __main__: No suitable window found for task: Triage production alert from monitoring
+2025-12-28 10:53:20 INFO __main__: Scheduling task: Refactor time estimation module for readability
+2025-12-28 10:53:20 INFO __main__: Task 'Refactor time estimation module for readability' placed in window 2025-12-30 -> 2026-01-13
+2025-12-28 10:53:20 INFO __main__: Scheduling task: Read and annotate causal inference lecture notes
+2025-12-28 10:53:20 INFO __main__: Task 'Read and annotate causal inference lecture notes' placed in window 2025-12-30 -> 2026-01-13
+2025-12-28 10:53:20 INFO __main__: Scheduling task: Draft outline for personal blog post on local-first LLM tools
+2025-12-28 10:53:20 INFO __main__: Task 'Draft outline for personal blog post on local-first LLM tools' placed in window 2025-12-30 -> 2026-01-13
+2025-12-28 10:53:20 INFO __main__: Scheduling task: Prepare agenda for architecture review meeting
+2025-12-28 10:53:23 INFO __main__: Task 'Prepare agenda for architecture review meeting' placed in window 2025-12-30 -> 2026-01-13
+2025-12-28 10:53:23 INFO __main__: Scheduling task: Organise photos from holiday trip
+2025-12-28 10:53:23 INFO __main__: Task 'Organise photos from holiday trip' placed in window 2025-12-30 -> 2026-01-13
+2025-12-28 10:56:50 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 10:56:50 INFO __main__: Starting Nornir scheduling run
+2025-12-28 10:58:29 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 10:58:29 INFO __main__: Starting Nornir scheduling run
+2025-12-28 10:58:40 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 10:58:40 INFO __main__: Starting Nornir scheduling run
+2025-12-28 10:58:40 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 10:58:45 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 10
+2025-12-28 10:58:45 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 30
+2025-12-28 10:58:46 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 10:58:46 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 10:58:47 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 10:58:48 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 10:58:48 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 45
+2025-12-28 10:58:49 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 10:58:49 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 10:58:49 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Reply to vendor invoice clarification email
+2025-12-28 10:58:49 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Book car service appointment
+2025-12-28 10:58:49 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Triage production alert from monitoring
+2025-12-28 10:58:49 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Refactor time estimation module for readability
+2025-12-28 10:58:49 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Read and annotate causal inference lecture notes
+2025-12-28 10:58:49 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Draft outline for personal blog post on local-first LLM tools
+2025-12-28 10:58:49 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Prepare agenda for architecture review meeting
+2025-12-28 10:58:49 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Organise photos from holiday trip
+2025-12-28 10:58:49 INFO backend.modules.smart_scheduling.scheduler: Schedule written to /Users/goose/Dev/Magnesium/Nornir/backend/stores/schedule.json
+2025-12-28 10:58:49 INFO __main__: Scheduling run complete
+2025-12-28 11:01:18 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 11:01:18 INFO __main__: Starting Nornir scheduling run
+2025-12-28 11:01:18 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 11:01:19 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 10
+2025-12-28 11:01:20 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 30
+2025-12-28 11:01:20 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:01:21 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:01:21 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:01:22 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:01:23 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 45
+2025-12-28 11:01:23 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:01:23 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 11:01:23 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Reply to vendor invoice clarification email
+2025-12-28 11:03:19 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 11:03:19 INFO __main__: Starting Nornir scheduling run
+2025-12-28 11:03:19 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 11:03:20 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 10
+2025-12-28 11:03:20 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 30
+2025-12-28 11:03:21 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:03:22 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:03:22 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:03:23 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:03:23 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 45
+2025-12-28 11:03:24 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:03:24 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 11:03:24 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Reply to vendor invoice clarification email
+2025-12-28 11:03:24 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Book car service appointment
+2025-12-28 11:03:24 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Triage production alert from monitoring
+2025-12-28 11:03:24 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Refactor time estimation module for readability
+2025-12-28 11:03:24 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Read and annotate causal inference lecture notes
+2025-12-28 11:03:24 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Draft outline for personal blog post on local-first LLM tools
+2025-12-28 11:03:24 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Prepare agenda for architecture review meeting
+2025-12-28 11:03:24 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Organise photos from holiday trip
+2025-12-28 11:03:24 INFO backend.modules.smart_scheduling.scheduler: Schedule written to /Users/goose/Dev/Magnesium/Nornir/backend/stores/schedule.json
+2025-12-28 11:03:24 INFO __main__: Scheduling run complete
+2025-12-28 11:21:16 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 11:21:16 INFO __main__: Starting Nornir scheduling run
+2025-12-28 11:21:16 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 11:21:22 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 10
+2025-12-28 11:21:23 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 30
+2025-12-28 11:21:24 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:21:24 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:21:25 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:21:26 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:21:26 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 45
+2025-12-28 11:21:27 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:21:27 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 11:21:27 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Triage production alert from monitoring
+2025-12-28 11:21:27 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Prepare agenda for architecture review meeting
+2025-12-28 11:21:27 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Refactor time estimation module for readability
+2025-12-28 11:21:27 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Read and annotate causal inference lecture notes
+2025-12-28 11:21:27 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Reply to vendor invoice clarification email
+2025-12-28 11:21:27 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Book car service appointment
+2025-12-28 11:21:27 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Draft outline for personal blog post on local-first LLM tools
+2025-12-28 11:21:27 INFO backend.modules.smart_scheduling.scheduler: Scheduling task: Organise photos from holiday trip
+2025-12-28 11:21:27 INFO backend.modules.smart_scheduling.scheduler: Schedule written to /Users/goose/Dev/Magnesium/Nornir/backend/stores/schedule.json
+2025-12-28 11:21:27 INFO __main__: Scheduling run complete
+2025-12-28 11:28:07 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 11:28:07 INFO __main__: Starting Nornir scheduling run
+2025-12-28 11:28:07 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 11:28:11 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 10
+2025-12-28 11:28:12 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 30
+2025-12-28 11:28:13 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:28:13 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:28:14 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:28:14 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:28:15 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 45
+2025-12-28 11:28:16 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:28:16 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 11:28:16 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Triage production alert from monitoring
+2025-12-28 11:28:16 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Prepare agenda for architecture review meeting
+2025-12-28 11:28:16 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Refactor time estimation module for readability
+2025-12-28 11:28:16 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Read and annotate causal inference lecture notes
+2025-12-28 11:28:16 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Reply to vendor invoice clarification email
+2025-12-28 11:28:16 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Book car service appointment
+2025-12-28 11:28:16 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Draft outline for personal blog post on local-first LLM tools
+2025-12-28 11:28:16 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Organise photos from holiday trip
+2025-12-28 11:28:16 INFO backend.modules.smart_scheduling.schedule: Schedule written to /Users/goose/Dev/Magnesium/Nornir/backend/stores/schedule.json
+2025-12-28 11:28:16 INFO __main__: Scheduling run complete
+2025-12-28 11:33:37 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 11:33:37 INFO __main__: Starting Nornir scheduling run
+2025-12-28 11:33:44 INFO google_auth_oauthlib.flow: "GET /?state=LXZdxGNJ6fg5A7bWBsXcP7XL9nhpsy&code=4/0ATX87lPUMIv8ZOFXIs_CB2AG5ox5Y0cYKvDsdUufRtOuHKvu8aZDO8n2Y7s4aBHc_EzfyQ&scope=https://www.googleapis.com/auth/calendar HTTP/1.1" 200 65
+2025-12-28 11:33:44 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 11:33:45 INFO __main__: Calendar context grabbed
+2025-12-28 11:33:45 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 11:33:49 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 10
+2025-12-28 11:33:50 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 30
+2025-12-28 11:33:51 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:33:51 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:33:52 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:33:52 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:33:53 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 45
+2025-12-28 11:33:54 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:33:54 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 11:33:54 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Triage production alert from monitoring
+2025-12-28 11:33:54 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Prepare agenda for architecture review meeting
+2025-12-28 11:33:54 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Refactor time estimation module for readability
+2025-12-28 11:33:54 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Read and annotate causal inference lecture notes
+2025-12-28 11:33:54 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Reply to vendor invoice clarification email
+2025-12-28 11:33:54 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Book car service appointment
+2025-12-28 11:33:54 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Draft outline for personal blog post on local-first LLM tools
+2025-12-28 11:33:54 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Organise photos from holiday trip
+2025-12-28 11:33:54 INFO backend.modules.smart_scheduling.schedule: Schedule written to /Users/goose/Dev/Magnesium/Nornir/backend/stores/schedule.json
+2025-12-28 11:33:54 INFO __main__: Scheduling run complete
+2025-12-28 11:33:54 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 11:40:25 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 11:40:25 INFO __main__: Starting Nornir scheduling run
+2025-12-28 11:40:25 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 11:40:33 INFO __main__: Calendar context grabbed
+2025-12-28 11:40:33 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 11:40:38 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 10
+2025-12-28 11:40:38 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 30
+2025-12-28 11:40:39 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:40:40 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:40:40 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:40:41 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:40:42 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 45
+2025-12-28 11:40:42 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:40:42 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 11:40:42 INFO backend.modules.smart_scheduling.schedule: Scheduling 8 tasks
+2025-12-28 11:40:42 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Triage production alert from monitoring
+2025-12-28 11:40:42 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Prepare agenda for architecture review meeting
+2025-12-28 11:40:42 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Refactor time estimation module for readability
+2025-12-28 11:40:42 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Read and annotate causal inference lecture notes
+2025-12-28 11:40:42 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Reply to vendor invoice clarification email
+2025-12-28 11:40:42 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Book car service appointment
+2025-12-28 11:40:42 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Draft outline for personal blog post on local-first LLM tools
+2025-12-28 11:40:42 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Organise photos from holiday trip
+2025-12-28 11:40:42 INFO backend.modules.smart_scheduling.schedule: Schedule written to /Users/goose/Dev/Magnesium/Nornir/backend/stores/schedule.json
+2025-12-28 11:40:42 INFO __main__: Scheduling run complete
+2025-12-28 11:40:42 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 11:40:43 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Prepare agenda for architecture review meeting (2025-12-30T00:05:00+11:00 → 2025-12-30T00:50:00+11:00)
+2025-12-28 11:40:44 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Refactor time estimation module for readability (2025-12-30T00:55:00+11:00 → 2025-12-30T01:55:00+11:00)
+2025-12-28 11:40:44 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Read and annotate causal inference lecture notes (2025-12-30T02:00:00+11:00 → 2025-12-30T03:00:00+11:00)
+2025-12-28 11:40:45 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Book car service appointment (2025-12-30T03:05:00+11:00 → 2025-12-30T03:35:00+11:00)
+2025-12-28 11:40:45 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Draft outline for personal blog post on local-first LLM tools (2025-12-30T03:40:00+11:00 → 2025-12-30T04:40:00+11:00)
+2025-12-28 11:40:46 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Organise photos from holiday trip (2025-12-30T04:45:00+11:00 → 2025-12-30T05:45:00+11:00)
+2025-12-28 11:40:46 INFO __main__: Schedule pushed to calendar
+2025-12-28 11:58:09 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 11:58:17 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 11:58:17 INFO __main__: Starting Nornir scheduling run
+2025-12-28 11:58:17 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 11:58:17 INFO __main__: Calendar context grabbed
+2025-12-28 11:58:17 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 11:58:22 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 10
+2025-12-28 11:58:23 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 30
+2025-12-28 11:58:24 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:58:24 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:58:25 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:58:25 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:58:26 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 45
+2025-12-28 11:58:27 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 11:58:27 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 12:00:43 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 12:00:43 INFO __main__: Starting Nornir scheduling run
+2025-12-28 12:00:43 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 12:00:44 INFO __main__: Calendar context grabbed
+2025-12-28 12:00:44 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 12:00:45 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 10
+2025-12-28 12:00:45 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 30
+2025-12-28 12:00:46 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:00:47 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:00:47 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:00:48 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:00:48 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 45
+2025-12-28 12:00:49 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:00:49 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 12:01:53 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 12:01:53 INFO __main__: Starting Nornir scheduling run
+2025-12-28 12:01:53 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 12:01:54 INFO __main__: Calendar context grabbed
+2025-12-28 12:01:54 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 12:01:54 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 10
+2025-12-28 12:01:55 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 30
+2025-12-28 12:01:56 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:01:56 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:01:57 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:01:57 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:01:58 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 45
+2025-12-28 12:01:59 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:01:59 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 chunks from calendar
+2025-12-28 12:01:59 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Triage production alert from monitoring
+2025-12-28 12:01:59 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Prepare agenda for architecture review meeting
+2025-12-28 12:01:59 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Refactor time estimation module for readability
+2025-12-28 12:01:59 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Read and annotate causal inference lecture notes
+2025-12-28 12:01:59 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Reply to vendor invoice clarification email
+2025-12-28 12:01:59 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Book car service appointment
+2025-12-28 12:01:59 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Draft outline for personal blog post on local-first LLM tools
+2025-12-28 12:01:59 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Organise photos from holiday trip
+2025-12-28 12:01:59 INFO backend.modules.smart_scheduling.schedule: Schedule written to /Users/goose/Dev/Magnesium/Nornir/backend/stores/schedule.json
+2025-12-28 12:01:59 INFO __main__: Scheduling run complete
+2025-12-28 12:01:59 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 12:02:00 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Prepare agenda for architecture review meeting (2025-12-30T09:05:00+10:05 → 2025-12-30T09:50:00+10:05)
+2025-12-28 12:02:00 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Refactor time estimation module for readability (2025-12-30T10:00:00+10:05 → 2025-12-30T11:00:00+10:05)
+2025-12-28 12:02:01 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Read and annotate causal inference lecture notes (2025-12-30T11:10:00+10:05 → 2025-12-30T12:10:00+10:05)
+2025-12-28 12:02:01 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Book car service appointment (2025-12-30T12:20:00+10:05 → 2025-12-30T12:50:00+10:05)
+2025-12-28 12:02:02 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Draft outline for personal blog post on local-first LLM tools (2025-12-30T13:00:00+10:05 → 2025-12-30T14:00:00+10:05)
+2025-12-28 12:02:02 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Organise photos from holiday trip (2025-12-30T14:10:00+10:05 → 2025-12-30T15:10:00+10:05)
+2025-12-28 12:02:02 INFO __main__: Schedule pushed to calendar
+2025-12-28 12:12:14 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 12:12:14 INFO __main__: Starting Nornir scheduling run
+2025-12-28 12:12:14 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 12:12:14 INFO __main__: Calendar context grabbed
+2025-12-28 12:12:14 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 12:12:35 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 12:12:35 INFO __main__: Starting Nornir scheduling run
+2025-12-28 12:12:35 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 12:12:35 INFO __main__: Calendar context grabbed
+2025-12-28 12:12:35 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 12:12:36 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 10
+2025-12-28 12:12:37 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 30
+2025-12-28 12:12:37 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:12:38 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:12:38 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:12:39 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:12:40 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 45
+2025-12-28 12:12:40 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:12:40 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 12:12:40 INFO backend.modules.smart_scheduling.chunk_calendar: Generating time-anchored chunks starting at 2025-12-28T01:12:40.860304+00:00
+2025-12-28 12:12:41 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 rolling chunks
+2025-12-28 12:12:41 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Triage production alert from monitoring
+2025-12-28 12:14:05 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 12:14:05 INFO __main__: Starting Nornir scheduling run
+2025-12-28 12:14:05 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 12:14:06 INFO __main__: Calendar context grabbed
+2025-12-28 12:14:06 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 12:14:07 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 10
+2025-12-28 12:14:08 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 30
+2025-12-28 12:14:08 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:14:09 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:14:10 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:14:10 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:14:11 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 45
+2025-12-28 12:14:12 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:14:12 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 12:14:12 INFO backend.modules.smart_scheduling.chunk_calendar: Generating time-anchored chunks starting at 2025-12-28T01:14:12.009480+00:00
+2025-12-28 12:14:12 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 rolling chunks
+2025-12-28 12:14:12 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Triage production alert from monitoring
+2025-12-28 12:14:49 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 12:14:49 INFO __main__: Starting Nornir scheduling run
+2025-12-28 12:14:49 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 12:14:50 INFO __main__: Calendar context grabbed
+2025-12-28 12:14:50 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 12:14:51 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 10
+2025-12-28 12:14:52 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 30
+2025-12-28 12:14:52 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:14:53 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:14:53 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:14:54 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:14:55 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 45
+2025-12-28 12:14:55 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:14:55 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 12:14:55 INFO backend.modules.smart_scheduling.chunk_calendar: Generating time-anchored chunks starting at 2025-12-28T01:14:55.794458+00:00
+2025-12-28 12:14:56 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 rolling chunks
+2025-12-28 12:14:56 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Triage production alert from monitoring
+2025-12-28 12:18:10 INFO backend.modules.smart_scheduling.estimate_time: Loaded system prompt and task data
+2025-12-28 12:18:10 INFO __main__: Starting Nornir scheduling run
+2025-12-28 12:18:10 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 12:18:10 INFO __main__: Calendar context grabbed
+2025-12-28 12:18:10 INFO backend.modules.smart_scheduling.estimate_time: Estimating and enriching 8 tasks
+2025-12-28 12:18:12 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 10
+2025-12-28 12:18:12 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 30
+2025-12-28 12:18:13 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:18:13 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:18:14 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:18:15 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:18:15 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 45
+2025-12-28 12:18:16 INFO backend.modules.smart_scheduling.estimate_time: Estimated time: 60
+2025-12-28 12:18:16 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 12:18:16 INFO backend.modules.smart_scheduling.chunk_calendar: Generating time-anchored chunks starting at 2025-12-28T01:18:16.394311+00:00
+2025-12-28 12:18:16 INFO backend.modules.smart_scheduling.chunk_calendar: Generated 13 rolling chunks
+2025-12-28 12:18:16 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Triage production alert from monitoring
+2025-12-28 12:18:16 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Prepare agenda for architecture review meeting
+2025-12-28 12:18:16 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Refactor time estimation module for readability
+2025-12-28 12:18:16 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Read and annotate causal inference lecture notes
+2025-12-28 12:18:16 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Reply to vendor invoice clarification email
+2025-12-28 12:18:16 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Book car service appointment
+2025-12-28 12:18:16 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Draft outline for personal blog post on local-first LLM tools
+2025-12-28 12:18:16 INFO backend.modules.smart_scheduling.schedule: Scheduling task: Organise photos from holiday trip
+2025-12-28 12:18:16 INFO backend.modules.smart_scheduling.schedule: Schedule written to /Users/goose/Dev/Magnesium/Nornir/backend/stores/schedule.json
+2025-12-28 12:18:16 INFO __main__: Scheduling run complete
+2025-12-28 12:18:16 INFO googleapiclient.discovery_cache: file_cache is only supported with oauth2client<4.0.0
+2025-12-28 12:18:17 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Prepare agenda for architecture review meeting (2025-12-28T01:23:16.394311+00:00 → 2025-12-28T02:08:16.394311+00:00)
+2025-12-28 12:18:18 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Refactor time estimation module for readability (2025-12-28T02:13:16.394311+00:00 → 2025-12-28T03:13:16.394311+00:00)
+2025-12-28 12:18:18 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Read and annotate causal inference lecture notes (2025-12-28T03:18:16.394311+00:00 → 2025-12-28T04:18:16.394311+00:00)
+2025-12-28 12:18:19 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Book car service appointment (2025-12-28T04:23:16.394311+00:00 → 2025-12-28T04:53:16.394311+00:00)
+2025-12-28 12:18:20 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Draft outline for personal blog post on local-first LLM tools (2025-12-28T04:58:16.394311+00:00 → 2025-12-28T05:58:16.394311+00:00)
+2025-12-28 12:18:20 INFO backend.modules.smart_scheduling.write_calendar: Created calendar event: Organise photos from holiday trip (2025-12-28T06:03:16.394311+00:00 → 2025-12-28T07:03:16.394311+00:00)
+2025-12-28 12:18:20 INFO __main__: Schedule pushed to calendar

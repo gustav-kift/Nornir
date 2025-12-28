@@ -1,0 +1,312 @@
+2025-12-30:
+  07:00-07:00 | Leave for school
+  19:00-20:30 | Youth Band
+
+2025-12-31:
+  22:00-22:00 | Go to Bed
+
+2026-01-03:
+  10:00-13:00 | Swedish School
+
+2026-01-06:
+  03:00-03:30 | Wake Back to Bed
+  19:00-20:30 | Youth Band
+
+2026-01-07:
+  03:00-03:30 | Wake Back to Bed
+  22:00-22:00 | Go to Bed
+
+2026-01-09:
+  03:00-03:30 | Wake Back to Bed
+
+2026-01-10:
+  10:00-13:00 | Swedish School
+
+2026-01-13:
+  19:00-20:30 | Youth Band
+
+2026-01-14:
+  22:00-22:00 | Go to Bed
+
+2026-01-17:
+  10:00-13:00 | Swedish School
+
+2026-01-20:
+  03:00-03:30 | Wake Back to Bed
+  19:00-20:30 | Youth Band
+
+2026-01-21:
+  03:00-03:30 | Wake Back to Bed
+  20:00-20:50 | Preply lesson - Yuchen C.
+  22:00-22:00 | Go to Bed
+
+2026-01-23:
+  03:00-03:30 | Wake Back to Bed
+
+2026-01-24:
+  10:00-13:00 | Swedish School
+
+2026-01-27:
+  07:00-07:00 | Leave for school
+  19:00-20:30 | Youth Band
+
+2026-01-28:
+  20:00-20:50 | Preply lesson - Yuchen C.
+  22:00-22:00 | Go to Bed
+
+2026-01-31:
+  10:00-13:00 | Swedish School
+
+2026-02-03:
+  03:00-03:30 | Wake Back to Bed
+  19:00-20:30 | Youth Band
+
+2026-02-04:
+  03:00-03:30 | Wake Back to Bed
+  20:00-20:50 | Preply lesson - Yuchen C.
+  22:00-22:00 | Go to Bed
+
+2026-02-05:
+  20:00-20:50 | Preply lesson - Yuchen C.
+
+2026-02-06:
+  00:00-00:00 | Janes Graces Dad's birthday
+  03:00-03:30 | Wake Back to Bed
+
+2026-02-07:
+  10:00-13:00 | Swedish School
+
+2026-02-10:
+  19:00-20:30 | Youth Band
+
+2026-02-11:
+  22:00-22:00 | Go to Bed
+
+2026-02-14:
+  10:00-13:00 | Swedish School
+
+2026-02-17:
+  03:00-03:30 | Wake Back to Bed
+  19:00-20:30 | Youth Band
+
+2026-02-18:
+  03:00-03:30 | Wake Back to Bed
+  22:00-22:00 | Go to Bed
+
+2026-02-20:
+  03:00-03:30 | Wake Back to Bed
+
+2026-02-21:
+  10:00-13:00 | Swedish School
+
+2026-02-24:
+  07:00-07:00 | Leave for school
+  19:00-20:30 | Youth Band
+
+2026-02-25:
+  22:00-22:00 | Go to Bed
+
+2026-02-28:
+  10:00-13:00 | Swedish School
+
+2026-03-03:
+  03:00-03:30 | Wake Back to Bed
+  19:00-20:30 | Youth Band
+
+2026-03-04:
+  03:00-03:30 | Wake Back to Bed
+  22:00-22:00 | Go to Bed
+
+2026-03-06:
+  03:00-03:30 | Wake Back to Bed
+
+2026-03-07:
+  10:00-13:00 | Swedish School
+
+2026-03-10:
+  19:00-20:30 | Youth Band
+
+2026-03-11:
+  22:00-22:00 | Go to Bed
+
+2026-03-14:
+  10:00-13:00 | Swedish School
+
+2026-03-17:
+  03:00-03:30 | Wake Back to Bed
+  19:00-20:30 | Youth Band
+
+2026-03-18:
+  03:00-03:30 | Wake Back to Bed
+  22:00-22:00 | Go to Bed
+
+2026-03-20:
+  03:00-03:30 | Wake Back to Bed
+
+2026-03-21:
+  10:00-13:00 | Swedish School
+
+2026-03-24:
+  19:00-20:30 | Youth Band
+
+2026-03-25:
+  22:00-22:00 | Go to Bed
+
+2026-03-28:
+  10:00-13:00 | Swedish School
+
+2026-03-31:
+  03:00-03:30 | Wake Back to Bed
+  07:00-07:00 | Leave for school
+  19:00-20:30 | Youth Band
+
+2026-04-01:
+  03:00-03:30 | Wake Back to Bed
+  22:00-22:00 | Go to Bed
+
+2026-04-03:
+  03:00-03:30 | Wake Back to Bed
+
+2026-04-04:
+  10:00-13:00 | Swedish School
+
+2026-04-07:
+  19:00-20:30 | Youth Band
+
+2026-04-08:
+  22:00-22:00 | Go to Bed
+
+2026-04-11:
+  10:00-13:00 | Swedish School
+
+2026-04-14:
+  03:00-03:30 | Wake Back to Bed
+  19:00-20:30 | Youth Band
+
+2026-04-15:
+  03:00-03:30 | Wake Back to Bed
+  22:00-22:00 | Go to Bed
+
+2026-04-17:
+  03:00-03:30 | Wake Back to Bed
+
+2026-04-18:
+  10:00-13:00 | Swedish School
+
+2026-04-21:
+  19:00-20:30 | Youth Band
+
+2026-04-22:
+  22:00-22:00 | Go to Bed
+
+2026-04-25:
+  10:00-13:00 | Swedish School
+
+2026-04-28:
+  03:00-03:30 | Wake Back to Bed
+  07:00-07:00 | Leave for school
+  19:00-20:30 | Youth Band
+
+2026-04-29:
+  03:00-03:30 | Wake Back to Bed
+  22:00-22:00 | Go to Bed
+
+2026-05-01:
+  03:00-03:30 | Wake Back to Bed
+
+2026-05-02:
+  10:00-13:00 | Swedish School
+
+2026-05-05:
+  19:00-20:30 | Youth Band
+
+2026-05-06:
+  22:00-22:00 | Go to Bed
+
+2026-05-09:
+  10:00-13:00 | Swedish School
+
+2026-05-12:
+  03:00-03:30 | Wake Back to Bed
+  19:00-20:30 | Youth Band
+
+2026-05-13:
+  03:00-03:30 | Wake Back to Bed
+  22:00-22:00 | Go to Bed
+
+2026-05-15:
+  03:00-03:30 | Wake Back to Bed
+
+2026-05-16:
+  10:00-13:00 | Swedish School
+
+2026-05-19:
+  19:00-20:30 | Youth Band
+
+2026-05-20:
+  22:00-22:00 | Go to Bed
+
+2026-05-23:
+  10:00-13:00 | Swedish School
+
+2026-05-26:
+  03:00-03:30 | Wake Back to Bed
+  07:00-07:00 | Leave for school
+  19:00-20:30 | Youth Band
+
+2026-05-27:
+  03:00-03:30 | Wake Back to Bed
+  22:00-22:00 | Go to Bed
+
+2026-05-29:
+  03:00-03:30 | Wake Back to Bed
+
+2026-05-30:
+  10:00-13:00 | Swedish School
+
+2026-06-02:
+  19:00-20:30 | Youth Band
+
+2026-06-03:
+  22:00-22:00 | Go to Bed
+
+2026-06-06:
+  10:00-13:00 | Swedish School
+
+2026-06-09:
+  03:00-03:30 | Wake Back to Bed
+  19:00-20:30 | Youth Band
+
+2026-06-10:
+  03:00-03:30 | Wake Back to Bed
+  22:00-22:00 | Go to Bed
+
+2026-06-12:
+  03:00-03:30 | Wake Back to Bed
+
+2026-06-13:
+  10:00-13:00 | Swedish School
+
+2026-06-16:
+  19:00-20:30 | Youth Band
+
+2026-06-17:
+  22:00-22:00 | Go to Bed
+
+2026-06-20:
+  10:00-13:00 | Swedish School
+
+2026-06-22:
+  00:00-00:00 | Happy birthday!
+
+2026-06-23:
+  03:00-03:30 | Wake Back to Bed
+  19:00-20:30 | Youth Band
+
+2026-06-24:
+  03:00-03:30 | Wake Back to Bed
+  22:00-22:00 | Go to Bed
+
+2026-06-26:
+  03:00-03:30 | Wake Back to Bed
+
